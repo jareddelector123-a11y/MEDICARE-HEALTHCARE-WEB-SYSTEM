@@ -1,0 +1,24 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="img/logo.svg"><link rel="stylesheet" href="css/style.css"><title>MediCare | Your Health, Our Priority</title></head><body>
+<header class="top"><a class="brand" href="index.html"><img src="img/logo.svg" alt="" width="40" height="40">MediCare</a><nav aria-label="Main"><a href="index.html">Home</a><a href="index.html#services">Services</a><a href="index.html#about">About</a><a href="staff.html">Login</a></nav></header>
+<section class="hero">
+  <div><h1>Your Health, Our Priority</h1><p>Convenient clinic services made simpler through technology</p>
+    <a class="btn" href="appointment.html">Make Appointments</a><a class="btn" href="#about">Learn More</a></div>
+  <form class="card code-box" id="codeForm" novalidate><h2>Already have appointment?</h2>
+    <label for="code" style="font-weight:400;font-size:22px">Enter Appointment Code</label>
+    <div class="search"><input id="code" placeholder="e.g. A12123" maxlength="8" autocomplete="off">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg></div>
+    <p class="err" id="codeErr" role="alert"></p><button class="btn" type="submit">Search Code</button></form>
+</section>
+<section class="today"><h2>Today at MediCare</h2><div class="pills" aria-live="polite">
+  <div class="pill"><span class="dot grey" id="openDot"></span><span id="openTxt">Checking...</span></div>
+  <div class="pill"><span aria-hidden="true">&#128100;</span><span><span id="waitCount">-</span> waiting</span></div>
+  <div class="pill"><span aria-hidden="true">&#128339;</span><span><span id="waitMin">-</span> mins. wait</span></div></div></section>
+<section class="sec" id="about"><h2>About MediCare</h2>
+  <p>MediCare provides accessible and organized clinic services designed to make the patient experience more convenient.</p>
+  <p>Our system helps connect patients and clinic personnel through digital appointment scheduling, pre-consultation, queue management, and patient records.</p><a class="btn" href="#services" style="margin-top:12px">Learn More</a></section>
+<section class="sec" id="services" style="padding-top:0"><h2 style="font-size:34px">Services</h2><div class="services">
+  <div class="card"><h3>General Consultation</h3>Check-ups and common health concerns.</div>
+  <div class="card"><h3>Follow-up Visit</h3>Review of an earlier consultation.</div>
+  <div class="card"><h3>Medicine &amp; Supplies</h3>Basic medicines and clinic necessities.</div></div></section>
+<section class="cta"><h2>Need to visit the clinic?</h2><p>Schedule your appointment in just a few steps!</p><a class="btn" href="appointment.html">Appoint Now!</a></section>
+<script src="js/common.js"></script><script src="js/home.js"></script></body></html>

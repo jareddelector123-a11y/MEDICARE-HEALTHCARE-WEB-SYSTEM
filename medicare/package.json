@@ -1,0 +1,14 @@
+{
+  "name": "medicare-web-system",
+  "version": "1.0.0",
+  "description": "MediCare clinic appointment and queue system (BSIT final project)",
+  "private": true,
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/smoke.js",
+    "seed-demo": "node scripts/seed-demo.js --yes"
+  }
+}

@@ -1,0 +1,28 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="img/logo.svg"><link rel="stylesheet" href="css/style.css"><title>Make an Appointment | MediCare</title></head><body>
+<header class="top"><a class="brand" href="index.html"><img src="img/logo.svg" alt="" width="40" height="40">MediCare</a><nav aria-label="Main"><a href="index.html">Home</a><a href="index.html#services">Services</a><a href="index.html#about">About</a><a href="staff.html">Login</a></nav></header>
+<div class="layout"><aside class="side"><h2>Making Appointment</h2>
+  <button class="step on" id="st1" type="button"><b>1</b>Appointment Details</button><div class="arrow" aria-hidden="true">&#11015;</div>
+  <button class="step" id="st2" type="button"><b>2</b>Pre-Consultation</button><div class="arrow" aria-hidden="true">&#11015;</div>
+  <button class="step" id="st3" type="button"><b>3</b>Review Appointment</button></aside>
+<main class="main">
+<section id="p1"><div class="row">
+  <div><label for="name">Patient's Name</label><input id="name" maxlength="100" autocomplete="name" placeholder="Fill"><p class="err" data-err="name"></p></div>
+  <div><label for="age">Patient's Age</label><select id="age"></select><p class="err" data-err="age"></p></div>
+  <div><label for="gender">Patient's Gender</label><select id="gender"><option value="">Select</option><option>Male</option><option>Female</option><option>Other</option></select><p class="err" data-err="gender"></p></div></div>
+  <div class="row"><div><label for="phone">Phone Number</label><input id="phone" type="tel" maxlength="20" autocomplete="tel" placeholder="Fill"><p class="err" data-err="phone"></p></div>
+  <div><label for="email">Email Address</label><input id="email" type="email" maxlength="120" autocomplete="email" placeholder="Fill"><p class="err" data-err="email"></p></div></div>
+  <div class="row"><div><label for="date">Preferred Date</label><select id="date"><option value="">Select...</option></select><p class="err" data-err="date"></p></div>
+  <div><span class="lbl" id="tl">Available Time</span><div class="chips" id="times" role="group" aria-labelledby="tl"><span class="sub">Select a date to see available times.</span></div><p class="sub">Highlighted times are available. &#128274; Full times are locked (5 patients per time).</p><p class="err" data-err="time"></p></div></div>
+  <label for="reason">Reason for Visit</label><textarea id="reason" maxlength="500" placeholder="Briefly describe your reason for visiting the clinic..."></textarea><p class="err" data-err="reason"></p>
+  <div class="actions"><button class="btn" type="button" id="next1">Continue</button></div></section>
+<section id="p2" hidden><p class="note">"Tell us a little about your concern. This information will help the clinic prepare for your consultation."</p>
+  <label for="concern">What is your main concern?</label><input id="concern" maxlength="300" placeholder="Fill"><p class="err" data-err="concern"></p>
+  <div class="row"><div><label for="started">When did it start?</label><select id="started"><option value="">Select...</option><option>Today</option><option>1-2 days ago</option><option>3-7 days ago</option><option>1-2 weeks ago</option><option>More than 2 weeks ago</option></select><p class="err" data-err="started"></p></div>
+  <div><span class="lbl" id="sl">Symptoms:</span><div class="chips" id="symptoms" role="group" aria-labelledby="sl"></div></div></div>
+  <input id="other" maxlength="40" placeholder="Describe other symptom" hidden style="margin-top:10px">
+  <label for="details">Additional Details</label><textarea id="details" maxlength="1000" placeholder="Anything else the clinic should know..."></textarea>
+  <div class="actions"><button class="btn" type="button" id="back2">Back</button><button class="btn" type="button" id="next2">Review</button></div></section>
+<section id="p3" hidden></section>
+<p class="err" id="formErr" role="alert" style="text-align:center;font-size:15px"></p>
+</main></div>
+<script src="js/common.js"></script><script src="js/appointment.js"></script></body></html>
